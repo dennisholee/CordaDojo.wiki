@@ -1,9 +1,9 @@
 Welcome to the CordaDojo wiki!
 
-Consensus - General agreement
-Provenance - Place of origin or earliest known history of something
-Immutability
-Finality
+* Consensus - General agreement
+* Provenance - Place of origin or earliest known history of something
+* Immutability
+* Finality
 
 ![](https://solutions.corda.net/_images/CMN2_HLA_Corda_network.png)
 
