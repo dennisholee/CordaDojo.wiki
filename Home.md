@@ -16,6 +16,18 @@ Corda is the open source blockchain platform, enabling businesses to transact di
 
 Corda Enterprise is an enterprise-ready commercial distribution of Corda specifically optimized to meet the demands of enterprises.
 
+# VOLTRON
+
+What is it: Voltron is led by R3 and CryptoBLK with tech supported by Microsoft’s cloud platform Azure. Voltron has onboarded 12 partner banks.
+
+Partners:.
+
+Description: Voltron uses R3’s DLT platform to digitize paper-based letters of credit (LOCs), a highly manual process today that banks are anxious to digitize in order to reduce fraud and speed up document turnaround. The consortia has been making headway in trade finance with its DLT platform called Corda.
+
+Milestones: Corda’s first blockchain plateform for businesses was unveiled in 2016. In May 2018, HSBC and ING used Corda, in partnership with CryptoBLK, to successfully complete a LOC for Cargill to ship soybeans from Argentina to Malaysia. In July 2018, R3 pivoted to B2B with Corda Enterprise, a business application of its commercial B2C blockchain.
+
+Src: [https://disruptionbanking.com/2018/11/06/the-5-trade-finance-consortia-testing-blockchain/](https://disruptionbanking.com/2018/11/06/the-5-trade-finance-consortia-testing-blockchain/)
+
 # Glossary 
 * AMQP—The serialization mechanism used within Corda for everything except flow checkpoints and RPC.
 * Artemis—The message queuing middleware used within Corda.
