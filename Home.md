@@ -1,5 +1,10 @@
 Welcome to the CordaDojo wiki!
 
+Consensus - General agreement
+Provenance - Place of origin or earliest known history of something
+Immutability
+Finality
+
 ![](https://solutions.corda.net/_images/CMN2_HLA_Corda_network.png)
 
 Corda is the open source blockchain platform, enabling businesses to transact directly and in strict privacy, reducing transaction and record-keeping costs and streamlining business operations.
@@ -20,4 +25,3 @@ Corda Enterprise is an enterprise-ready commercial distribution of Corda specifi
 * Node—A communication point on the Corda network and also the provider of the virtual machine in which Corda runs.
 * Notary Service—A network service that guarantees that it will only add its signature to transactions if all input states have not been consumed.
 * Output—In the Corda model, a state generated from a transaction (note that multiple outputs can be generated from one transaction). They are then used as inputs for subsequent transactions.
-* Provenance - Place of origin or earliest known history of something
