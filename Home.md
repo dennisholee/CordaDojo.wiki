@@ -5,6 +5,11 @@ Welcome to the CordaDojo wiki!
 * Immutability
 * Finality
 
+Business Requirements
+* Asset - Support multiple class and types
+* Identity - Requires participants to have an identity normally via x509 certificates
+* Endorsement - Only involved parties to agree
+
 ![](https://solutions.corda.net/_images/CMN2_HLA_Corda_network.png)
 
 Corda is the open source blockchain platform, enabling businesses to transact directly and in strict privacy, reducing transaction and record-keeping costs and streamlining business operations.
