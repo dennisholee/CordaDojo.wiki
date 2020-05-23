@@ -1,5 +1,7 @@
 Welcome to the CordaDojo wiki!
 
+![](https://solutions.corda.net/_images/CMN2_HLA_Corda_network.png)
+
 Corda is the open source blockchain platform, enabling businesses to transact directly and in strict privacy, reducing transaction and record-keeping costs and streamlining business operations.
 
 Corda Enterprise is an enterprise-ready commercial distribution of Corda specifically optimized to meet the demands of enterprises.
