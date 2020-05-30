@@ -23,7 +23,15 @@ Corda Enterprise is an enterprise-ready commercial distribution of Corda specifi
 
 Src: [https://www.corda.net/blog/peer-to-peer-enterprise-blockchain-networking-with-the-corda-firewall/](https://www.corda.net/blog/peer-to-peer-enterprise-blockchain-networking-with-the-corda-firewall/)
 
+![https://docs.corda.net/en/images/node_bridge_float.png](https://docs.corda.net/en/images/node_bridge_float.png)
+Src: [https://docs.corda.net/docs/corda-enterprise/4.2/corda-firewall-component.html](https://docs.corda.net/docs/corda-enterprise/4.2/corda-firewall-component.html)
+
 [https://www.corda.net/blog/corda-firewall-components-pki-deployment/](https://www.corda.net/blog/corda-firewall-components-pki-deployment/)
+
+
+
+Corda RPC Reconnecting Client
+[https://www.corda.net/blog/corda-rpc-reconnecting-client/](https://www.corda.net/blog/corda-rpc-reconnecting-client/)
 
 # VOLTRON
 
