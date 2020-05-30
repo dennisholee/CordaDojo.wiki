@@ -1,3 +1,10 @@
+# Install JDK 8
+```sh
+brew tap homebrew/cask-versions
+brew update
+brew cask install adoptopenjdk8
+```
+
 # Compilation Issues
 
 ## Could not initialize class org.codehaus.groovy.runtime.InvokerHelper
