@@ -31,3 +31,5 @@ task deployNodes(type: net.corda.plugins.Cordform, dependsOn: ['jar']) {
 <img src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Node_Info.png" width="500" />
 
 <img src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Network_Info.png" width="500" />
+
+<img src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Executed_Flow.png" width="500" />
