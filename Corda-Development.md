@@ -84,4 +84,10 @@ QUASAR WARNING: Fibers are set to verify instrumentation. This may *severely* ha
 </p>
 </details>
 
+Locate quasar agent:
+
+```console
+find . -name *.jar -print | grep quasar
+./build/nodes/.cache/apps/net.corda.node.Corda_4.4/quasar-core-0.7.12_r3-jdk8.jar
+```
 <img src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Quasar_Agent.png" width="500" />
