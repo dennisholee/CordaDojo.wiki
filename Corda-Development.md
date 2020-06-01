@@ -48,4 +48,24 @@ zipStorePath=wrapper/dists
 ```
 
 
+## net.corda.core.serialization.internal.MissingSerializerException: Unable to create an object serializer for type class
+
+<details>
+<summary>Sample Output</summary>
+<p>
+
+```console
+[1;31m[ERROR] 14:18:48,252 [main] transactions.TransactionBuilder. - The transaction currently built will not validate because of an unknown error most likely caused by a
+                        missing dependency in the transaction attachments.
+                        Please contact the developer of the CorDapp for further instructions. [errorCode=xzudhv, moreInformationAt=https://errors.corda.net/OS/4.4/xzudhv]
+[m net.corda.core.serialization.internal.MissingSerializerException: data(net.corda.core.contracts.ContractState) -> Unable to create an object serializer for type class com.template.states.TemplateState:
+Mandatory constructor parameters [arg0, arg1] are missing from the readable properties []
+
+Either provide getters or readable fields for [arg0, arg1], or provide a custom serializer for this type
+```
+
+</p>
+</details>
+
+<image src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Eclipse_Serialization_Exception.png" width=500" />
 
