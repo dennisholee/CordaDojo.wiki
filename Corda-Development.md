@@ -69,3 +69,19 @@ Either provide getters or readable fields for [arg0, arg1], or provide a custom 
 
 <img src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Eclipse_Serialization_Exception.png" width="500" />
 
+## Quasar Java Agent isn't running.
+
+<details>
+<summary>Sample Output</summary>
+<p>
+
+```console
+QUASAR WARNING: Assertions enabled. This may harm performance.
+QUASAR WARNING: Quasar Java Agent isn't running. If you're using another instrumentation method you can ignore this message; otherwise, please refer to the Getting Started section in the Quasar documentation.
+QUASAR WARNING: Fibers are set to verify instrumentation. This may *severely* harm performance.
+```
+
+</p>
+</details>
+
+<img src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Quasar_Agent.png" width="500" />
