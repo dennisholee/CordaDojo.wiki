@@ -1,0 +1,1 @@
+8 Decimal Capital Enterprise Solution: [https://www.slideshare.net/RemiGai/8-decimal-capital-enterprise-solution-overview-124024123](https://www.slideshare.net/RemiGai/8-decimal-capital-enterprise-solution-overview-124024123)
