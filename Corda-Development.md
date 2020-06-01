@@ -67,5 +67,5 @@ Either provide getters or readable fields for [arg0, arg1], or provide a custom 
 </p>
 </details>
 
-<image src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Eclipse_Serialization_Exception.png" width=500" />
+<img src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Eclipse_Serialization_Exception.png" width="500" />
 
