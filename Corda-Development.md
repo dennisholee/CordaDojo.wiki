@@ -91,3 +91,23 @@ find . -name *.jar -print | grep quasar
 ./build/nodes/.cache/apps/net.corda.node.Corda_4.4/quasar-core-0.7.12_r3-jdk8.jar
 ```
 <img src="https://github.com/dennisholee/CordaDojo/blob/master/Wiki/Corda_Console_Explorer-Quasar_Agent.png" width="500" />
+
+
+## FinalityFlow will record the notarised transaction locally
+
+```console
+java.lang.IllegalArgumentException: Do not provide flow sessions for the local node. FinalityFlow will record the notarised transaction locally.
+```
+
+Reference: [https://groups.io/g/corda-dev/topic/flow_issues_in_4_0_rc4/29986269?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,29986269](https://groups.io/g/corda-dev/topic/flow_issues_in_4_0_rc4/29986269?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,29986269)
+
+Before
+```java
+FlowSession flowSession = initiateFlow(this.borrower);
+FinalityFlow flow = new FinalityFlow(signedTx, flowSession);
+```
+
+After
+```java
+FinalityFlow flow = new FinalityFlow(signedTx, ListUtils.EMPTY_LIST);
+```
